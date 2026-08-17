@@ -1,6 +1,6 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mert-akbiyik&label=Profile%20views&color=555555&style=flat" alt="Profile Views" /> </p>
 <h1 align="center">Mert AKBIYIK</h1>
-<p align="center">Junior .NET Backend Developer</p>
+<p align="center">.NET Backend Developer</p>
 <p align="center">Turning ideas into backend applications with C# & .NET.</p>
 
 <p align="center">
